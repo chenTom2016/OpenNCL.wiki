@@ -12,7 +12,7 @@ Environment: **Windows + Python + Ruby**
     
 Last Updated: January 2, 2026, 15:05
 
-This project uses the **GPL** and **MIT**license.
+This project uses the **LGPL** and **MIT**license.
 
 ---
 

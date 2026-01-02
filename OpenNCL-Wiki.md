@@ -15,7 +15,7 @@ Last Updated: January 2, 2026, 15:05
 This project uses the **GPL** and **MIT**license.
 
 ---
----
+
 
 # OpenNCL v3.0  
 

@@ -1,8 +1,10 @@
-Welcome to the **OpenNCL** wiki!
 
-This is a multi-functional command-line application (**OpenNCL v3.0**) that I developed using _Python_ and _Ruby._
+
+#Welcome to the **OpenNCL** wiki!
+---
+This is a multi-functional command-line application (**OpenNCL v3.0**) that I developed using **_Python_** and **_Ruby._**
     
-**OpenNCL **(Open New Command Line OS 3.0)
+**OpenNCL**(_Open New Command Line OS v3.0_)
     
 Author: **ChenTom2016**
     
@@ -10,12 +12,13 @@ Environment: **Windows + Python + Ruby**
     
 Last Updated: January 2, 2026, 15:05
 
-This project uses the **GPL** and **MIT **license.
+This project uses the **GPL** and **MIT**license.
+
+---
 
 # OpenNCL v3.0  
 
-<p align="center">
-  <img src="assets/logo.png" width="120" alt="Command Line Logo"><br>
+
   <b>A multifunctional Python-based Command Line Tool</b><br>
   <i>A powerful Python CLI utility with multiple features</i>
 </p>
@@ -28,23 +31,19 @@ This project uses the **GPL** and **MIT **license.
   <a href="https://github.com/chenTom2016/new-command/network/members"><img src="https://img.shields.io/github/forks/chenTom2016/new-command.svg"></a>
 </p>
 
----
 
 ## 📑 Navigation
 - [✨ Features](#-features)  
 - [🚀 Quick Start](#-quick-start)  
 - [📷 Screenshots](#-screenshots)  
 - [🛠 Author](#-author)  
-- [🌍 中文版](#-中文版)  
+
 
 
 ---
 
 ## ✨ Features  
 
-<p align="center">
-  <img src="assets/banner.png" width="90%" alt="Command Line Banner">
-</p>
 
 - 🖥 **CLI Shell**
   - Built-in commands: help, dir, date, ip, exit
@@ -101,26 +100,13 @@ python "command Line.py"
 
 ---
 
-## 📷 Screenshots  
-
-<p align="center">
-  <img src="assets/calc.png" width="45%" alt="Calculator Screenshot">
-  <img src="assets/qr.png" width="45%" alt="QR Tool Screenshot">
-</p>
-
----
 
 ## 🛠 Author  
 - Author: **Tom (chenTom2016)**  
-- GitHub: [chenTom2016](https://github.com/chenTom2016)  
-
+- GitHub: [chenTom2016](https://github.com/chenTom2016)
+- Contact Us:**OpenNCL@outlook.com**  
 ---
-
-## 🌍 中文版  
-👉 [点击这里查看中文版](README_CN.md)  
-
----
-
+This webpage was last updated on **January 2, 2026 at 16:14**.
 
 
 

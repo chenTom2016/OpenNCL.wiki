@@ -96,7 +96,10 @@ This project uses the **LGPL** and **MIT**license.
 
 ### Run  
 ```bash
-python "command Line.py"
+python "OpenNCL.py"
+```
+```bash
+OpenNCL.exe
 ```
 
 ---

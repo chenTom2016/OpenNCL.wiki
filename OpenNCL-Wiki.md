@@ -4,21 +4,23 @@
 ---
 This is a multi-functional command-line application (**OpenNCL v3.0**) that I developed using **_Python_** and **_Ruby._**
     
-**OpenNCL**(_Open New Command Line OS v3.0_)
+**OpenNCL**(_Open New Command Line OS_)
     
 Author: **ChenTom2016**
     
 Environment: **Windows + Python + Ruby**
     
-Last Updated: January 2, 2026, 15:05
+Last Updated: February 5, 2026
 
 This project uses the **LGPL** and **MIT**license.
+
+>[!Note]
+>This app is available in Linux and Windows versions; please choose the appropriate version when downloading.
 
 ---
 
 
-# OpenNCL v3.0  
-
+# OpenNCL 
 
   <b>A multifunctional Python-based Command Line Tool</b><br>
   <i>A powerful Python CLI utility with multiple features</i>
@@ -95,12 +97,28 @@ This project uses the **LGPL** and **MIT**license.
   ```
 
 ### Run  
-```bash
-python "OpenNCL.py"
-```
-```bash
-OpenNCL.exe
-```
+
+Windows:
+>
+> ```bash
+> python "OpenNCL.py"
+> ```
+>
+> ```bash
+> OpenNCL.exe
+> ```
+>
+> ```bash
+> OpenNCL.cmd
+> ```
+
+
+Linux:
+>
+> ```bash
+> python "OpenNCL.py"
+> ```
+
 
 ---
 
@@ -109,8 +127,10 @@ OpenNCL.exe
 - Author: **Tom (chenTom2016)**  
 - GitHub: [chenTom2016](https://github.com/chenTom2016)
 - Contact Us:**OpenNCL@outlook.com**  
+
 ---
-This webpage was last updated on **January 2, 2026 at 16:14**.
+
+This webpage was last updated on **February 5, 2026**.
 
 
 

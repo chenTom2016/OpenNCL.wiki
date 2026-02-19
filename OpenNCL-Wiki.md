@@ -14,13 +14,15 @@ Last Updated: February 5, 2026
 
 This project uses the **LGPL** and **MIT**license.
 
->[!Note]
+
+>[!TIP]
 >This app is available in Linux and Windows versions; please choose the appropriate version when downloading.
 
 ---
 
 
-# OpenNCL 
+# OpenNCL
+
 
   <b>A multifunctional Python-based Command Line Tool</b><br>
   <i>A powerful Python CLI utility with multiple features</i>
@@ -35,15 +37,17 @@ This project uses the **LGPL** and **MIT**license.
 </p>
 
 
+
 ## 📑 Navigation
+
+
 - [✨ Features](#-features)  
-- [🚀 Quick Start](#-quick-start)  
-- [📷 Screenshots](#-screenshots)  
+- [🚀 Quick Start](#-quick-start).                                                            
 - [🛠 Author](#-author)  
 
 
 
----
+---    
 
 ## ✨ Features  
 
@@ -52,35 +56,45 @@ This project uses the **LGPL** and **MIT**license.
   - Built-in commands: help, dir, date, ip, exit
   - System commands: python, node, cmd, powershell, notepad, explorer  
 
+
 - 📦 **Module Installer**  
   - Similar to `pip`, supports `install <module-name>` or git URL installation  
+
 
 - 🎨 **Colorful Output**  
   - Supports `color(fg, bg)` for custom colors  
 
+
 - 🖼 **Screenshot Tool**  
   - Fullscreen or area screenshot with preview  
 
+
 - 📱 **Advanced QR Code Tool**  
   - Custom colors, LOGO embedding, batch generation, history list  
+
 
 - 🧮 **Enhanced Calculator**  
   - Supports scientific functions, history, memory operations  
   - Includes the Windows classic Easter Egg `2016 ÷ 13` 🎉  
 
+
 - 🔒 **File Encryption & Decryption**  
   - Based on `cryptography.Fernet`, supports recursive encryption  
 
+
 - 🌐 **Translator**  
   - Based on Google Translate, usage: `translate <from> <to> <text>`  
+
 
 - 🔍 **Search & Open**  
   - Example: `{search:Google}: OpenAI`  
   - Or `{open:www.python.org}`  
 
+
 - ⚡ **Pro Mode**  
   - Enter with `mode pro`  
   - Supports `ping`, `open`, `encrypt`, `scan` commands  
+
 
 - 📝 **X++ Interpreter**  
   - Lightweight interpreter with variables, expressions, conditions, REPL  
@@ -129,8 +143,7 @@ Linux:
 - Contact Us:**OpenNCL@outlook.com**  
 
 ---
-
-This webpage was last updated on **February 5, 2026**.
+This webpage was last updated on **February 18, 2026**.
 
 
 
